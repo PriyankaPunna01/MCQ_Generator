@@ -44,6 +44,12 @@ const Signup = () => {
       setError("Password must be at least 6 characters")
       return
     }
+    const passwordRegex = /^(?=.*[0-9])(?=.*[!@#$%^&*])/;
+
+if (!passwordRegex.test(formData.password)) {
+  setError("Password must contain at least one number and one special character")
+  return
+}
 
     setLoading(true)
 

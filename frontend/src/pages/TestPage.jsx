@@ -161,6 +161,22 @@ const TestPage = () => {
     navigate("/test-setup")
   }
 
+  // Lock body overflow when modal is open
+  useEffect(() => {
+    if (showEndTestModal) {
+      document.body.style.overflow = "hidden"
+      document.documentElement.style.overflow = "hidden"
+    } else {
+      document.body.style.overflow = "auto"
+      document.documentElement.style.overflow = "auto"
+    }
+
+    return () => {
+      document.body.style.overflow = "auto"
+      document.documentElement.style.overflow = "auto"
+    }
+  }, [showEndTestModal])
+
   if (!testData) {
     return <div className="loading">Loading test...</div>
   }

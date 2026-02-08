@@ -94,14 +94,16 @@
   margin-bottom: 24px;
 }
 
-.input-group label {
-  display: block;
-  color: #f1f5f9;
-  font-size: 14px;
-  font-weight: 600;
-  margin-bottom: 8px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+.auth-container .input-group label {
+  display: block !important;
+  color: #3b82f6 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  margin-bottom: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 .input-group input {

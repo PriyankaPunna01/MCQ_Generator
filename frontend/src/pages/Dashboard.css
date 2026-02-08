@@ -132,12 +132,12 @@
   font-weight: 500;
 }
 
-/* New quick action buttons section with 3 buttons in one row */
+/* Quick action buttons section with 4 buttons */
 .dashboard-quick-actions {
   max-width: 1400px;
   margin: 0 auto 40px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 24px;
 }
 

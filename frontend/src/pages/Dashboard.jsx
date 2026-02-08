@@ -139,6 +139,10 @@ const Dashboard = () => {
           <div className="action-icon">🎯</div>
           <div className="action-label">Take Test</div>
         </div>
+        <div className="action-button" onClick={() => navigate("/summarize")}>
+          <div className="action-icon">📄</div>
+          <div className="action-label">Summarize</div>
+        </div>
       </div>
 
       <div className="dashboard-section">
